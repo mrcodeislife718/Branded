@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Branded — Stories Beneath the Skin</title>
+  <desc id="desc">Full-canvas Branded digital magazine and media network logo.</desc>
+  <rect width="1536" height="1024" fill="#000000"/>
+  <text x="768" y="180" text-anchor="middle" fill="#FFFFFF" font-family="Arial Narrow, Impact, sans-serif" font-size="54" letter-spacing="20">STORIES <tspan fill="#D20A0A">BENEATH</tspan> THE SKIN.</text>
+  <text x="768" y="605" text-anchor="middle" fill="#F3F3F3" font-family="Impact, Arial Black, sans-serif" font-size="330" letter-spacing="-8">BRANDED</text>
+  <path d="M310 650 L310 742 M382 650 L382 708 M514 650 L514 755 M687 650 L687 720 M823 650 L823 770 M1036 650 L1036 735 M1169 650 L1169 760" stroke="#D20A0A" stroke-width="18" stroke-linecap="round"/>
+  <path d="M260 635 C500 700 980 700 1276 635" fill="none" stroke="#D20A0A" stroke-width="28" opacity="0.95"/>
+  <text x="768" y="805" text-anchor="middle" fill="#D20A0A" font-family="Arial, Helvetica, sans-serif" font-size="56" letter-spacing="28">DIGITAL MAGAZINE</text>
+  <text x="768" y="912" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="9">CULTURE  |  IDENTITY  |  ART  |  SURVIVAL  |  REBELLION  |  TRANSFORMATION</text>
+</svg>
